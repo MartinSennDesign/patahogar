@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nombre": "Flan",
+    "raza": "Labrador",
+    "edad": "2 años",
+    "genero": "Macho",
+    "tamaño": "grande",
+    "descripcion": "Flan es un labradorazo de pura energía. Le encanta jugar a buscar la pelota y es súper cariñoso con todos. Ideal para familias con niños.",
+    "temperamento": ["Juguetón", "Cariñoso", "Activo"],
+    "emoji": "🐶",
+    "colorCard": "mint"
+  },
+  {
+    "id": 2,
+    "nombre": "Luna",
+    "raza": "Mestiza",
+    "edad": "4 años",
+    "genero": "Hembra",
+    "tamaño": "mediano",
+    "descripcion": "Luna es una perrita tranquila y muy inteligente. Ya está adiestrada y se lleva bien con otros perros. Perfecta para departamentos.",
+    "temperamento": ["Tranquila", "Inteligente", "Adiestrada"],
+    "emoji": "🐕",
+    "colorCard": "peach"
+  },
+  {
+    "id": 3,
+    "nombre": "Biscuit",
+    "raza": "Beagle",
+    "edad": "1 año",
+    "genero": "Macho",
+    "tamaño": "pequeño",
+    "descripcion": "Biscuit es un cachorrón curioso que quiere explorar todo. Lleva poco tiempo en el refugio y busca su primer hogar permanente.",
+    "temperamento": ["Curioso", "Enérgico", "Explorador"],
+    "emoji": "🦮",
+    "colorCard": "butter"
+  },
+  {
+    "id": 4,
+    "nombre": "Mochi",
+    "raza": "Shih Tzu",
+    "edad": "5 años",
+    "genero": "Hembra",
+    "tamaño": "pequeño",
+    "descripcion": "Mochi es una princesita elegante y muy mimosa. Le encanta estar en el regazo y disfrutar de mimos todo el día.",
+    "temperamento": ["Mimosa", "Tranquila", "Elegante"],
+    "emoji": "🐩",
+    "colorCard": "lavender"
+  },
+  {
+    "id": 5,
+    "nombre": "Thor",
+    "raza": "Golden Retriever",
+    "edad": "3 años",
+    "genero": "Macho",
+    "tamaño": "grande",
+    "descripcion": "Thor es un grandulón de corazón enorme. Ama el agua, los niños y las caminatas largas. El compañero de aventuras perfecto.",
+    "temperamento": ["Leal", "Juguetón", "Amoroso"],
+    "emoji": "🐕‍🦺",
+    "colorCard": "mint"
+  },
+  {
+    "id": 6,
+    "nombre": "Canela",
+    "raza": "Cocker Spaniel",
+    "edad": "2 años",
+    "genero": "Hembra",
+    "tamaño": "mediano",
+    "descripcion": "Canela tiene unas orejitas largas preciosas y una personalidad dulce. Le encanta el contacto físico y nunca se separa de su persona favorita.",
+    "temperamento": ["Dulce", "Fiel", "Cariñosa"],
+    "emoji": "🐶",
+    "colorCard": "peach"
+  },
+  {
+    "id": 7,
+    "nombre": "Pistacho",
+    "raza": "Dachshund",
+    "edad": "6 años",
+    "genero": "Macho",
+    "tamaño": "pequeño",
+    "descripcion": "Pistacho es un perro salchicha con mucha personalidad. Un poco terco pero muy gracioso. Busca un hogar paciente y con mucho amor.",
+    "temperamento": ["Gracioso", "Terco", "Carismático"],
+    "emoji": "🐕",
+    "colorCard": "butter"
+  },
+  {
+    "id": 8,
+    "nombre": "Nube",
+    "raza": "Samoyedo",
+    "edad": "1 año",
+    "genero": "Hembra",
+    "tamaño": "grande",
+    "descripcion": "Nube es esponjosa como su nombre lo indica. Le encanta el frío, jugar en la nieve y recibir cepillados. Una perrita de cuento.",
+    "temperamento": ["Alegre", "Esponjosa", "Amigable"],
+    "emoji": "🐶",
+    "colorCard": "lavender"
+  }
+]
